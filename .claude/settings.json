@@ -11,7 +11,18 @@
       "Bash(git clean:*)",
       "Bash(git branch -D:*)",
       "Bash(rm -rf:*)",
-      "Bash(rm -r:*)"
+      "Bash(rm -r:*)",
+      "Read(/.env)",
+      "Read(/.env.*)",
+      "Bash(git * --hard*)",
+      "Bash(git checkout -- *)",
+      "Bash(git restore *)",
+      "Bash(git stash drop *)",
+      "Bash(gh pr merge *)",
+      "Bash(gh api *merge*)",
+      "Edit(/tools/check_chapter.py)",
+      "Edit(/.claude/settings*.json)",
+      "Edit(/.github/workflows/**)"
     ]
   },
   "hooks": {
