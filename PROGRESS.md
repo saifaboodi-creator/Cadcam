@@ -1,6 +1,6 @@
 # Progress Log
 
-Resume point for any new session. Update after every chapter.
+Resume point for any new session. Update after every chapter. See also `HANDOFF.md` (state, open items, lessons; updated 2027-01-01).
 
 ## Rules for Chapters 10–20 (from the author)
 - Same outline (`OUTLINE.md`), structure, style (`STYLE.md`) and depth as Chapters 1–9.
