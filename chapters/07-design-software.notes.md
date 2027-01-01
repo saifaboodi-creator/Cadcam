@@ -68,3 +68,11 @@ Applied all 22 findings from `reviews/07-review.md` (author: "approve all"). Eac
 - **#21** Key Points: colour and geometry check [1], verify automated margins [2]; "never design on an unclear margin" left uncited.
 - **#22** Summary reference count 19 → 21; caveat now refers to Table 7.2.
 
+## Author-approved additions 2027-01-01 (articles from the author's Google Sheet)
+- **Added (7.8.1):** Caceda-Saavedra 2026, J Prosthodont (PMID 43253176), new ref 15. In vitro, 5 groups of 15 crowns; abstract only.
+- **Added (7.8.3):** Vorovenci 2026, Oral (Basel) (PMID 43213601), new ref 22. Systematic review, 14 studies; abstract and full text (PMC13881046) read.
+- **Changed:** closing paragraph of 7.8.3 (four reviews reported time savings; shorter design time does not mean less adjustment), Table 7.3 row 1 and the AI Key Point (citations only).
+- **Not used:** the occlusal figures for ref 22's one clinical study (interim crowns). The full text gives 149 vs 105 µm in one place and a 3–4 µm difference in another, while the abstract concludes that occlusion was comparable.
+- **References to check:** ref 15 is online-first.
+- **Reference numbers changed** (`tools/renum.py`). Sections above this one use the earlier numbering. Old → new: 15→16, 16→17, 17→18, 18→19, 19→20, 20→21, 21→23.
+- References: 21 → 23. Inline [UNVERIFIED]: 0.

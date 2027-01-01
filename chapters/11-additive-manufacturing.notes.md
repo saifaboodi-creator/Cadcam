@@ -85,3 +85,9 @@ Applied all 28 confirmed findings from `reviews/11-review.md` (author: "approve 
 - **Reference numbers changed** (`tools/renum.py`). Old → new: 1→3 (Dawood), 3→1 (Abduo), 25→26 (Rus), 26→27 (Dinescu); new Cai 2025 = 25. Unlisted numbers are unchanged. All 27 references are cited; every cited number is in the list.
 - References: 26 → 27. Inline [UNVERIFIED] in the chapter: 0 → 3 (one claim, finding 4).
 - Tables changed: 11.1 (two cells and a note), 11.2 (three rows), 11.3 (six rows). Figures: only the Figure 11.3 caption changed.
+
+## Author-approved additions 2027-01-01 (articles from the author's Google Sheet)
+- **Added (opening paragraph of 11.4):** Lao 2026, J Dent (PMID 43241876), new ref 12. Machine-learning analysis of 53 studies plus an in vitro test; abstract only. RMS values rounded from 162.1, 88.5 and 68.2 µm; the abstract's "bridge" is given as FDP.
+- **References to check:** ref 12 is online-first.
+- **Reference numbers changed** (`tools/renum.py`). Sections above this one use the earlier numbering. Old → new: 12–27 each move up by one (12→13 … 27→28).
+- References: 27 → 28. Inline [UNVERIFIED]: 3 (unchanged).

@@ -85,3 +85,10 @@ Applied all 32 confirmed findings from `reviews/19-review.md` (author: "approve 
 - **#30** Key Points: PEEK 87.4% satisfactory, overall complication rate 20.1%, mostly minor [25]; trauma statement cited to [26].
 - **#31** Ref 9: full title with ": an in vivo study".
 - **#32** Notes: Connert caveat replaced (mm³ confirmed in the PubMed abstract).
+
+## Author-approved additions 2027-01-01 (articles from the author's Google Sheet)
+- **Added (19.2.2):** Salloum 2026, J Dent (PMID 43198880), new ref 4. In vitro, 20 printed mandibular models; abstract only.
+- **Not used:** the lower interproximal error of CBCT-only models in ideal and mild crowding, which the authors say was sensitive to clustering.
+- **References to check:** ref 4 is online-first.
+- **Reference numbers changed** (`tools/renum.py`). Sections above this one use the earlier numbering. Old → new: 4–26 each move up by one (4→5 … 26→27).
+- References: 26 → 27. Inline [UNVERIFIED]: 0.
