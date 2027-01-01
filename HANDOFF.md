@@ -3,11 +3,12 @@
 Last updated: 2027-01-01. Read `CLAUDE.md` first, then this file, then `PROGRESS.md`.
 
 ## Where the book stands
-- 20 chapters, all **Draft 2 (reviewed)**. 482 references, 57 figures, 62 tables.
+- 20 chapters, all **Draft 2 (reviewed)**. 486 references, 57 figures, 62 tables.
 - An independent review of every chapter (2026-11-22) found 540 problems (1 critical, 85 major, 454 minor). The author approved all of them and all were applied. Reports are in `reviews/NN-review.md`, each finding marked "Y — Done"; each chapter's notes file has a "## Review 2026-11-22" section.
 - 39 inline **[UNVERIFIED]** marks remain (Ch 14: 12, Ch 1: 8, Ch 3: 4, Ch 4/11/20: 3 each, Ch 2/5: 2 each, Ch 10/16: 1 each). Each is listed in its notes file. These are the claims the abstracts could not confirm.
 - `python3 -I tools/check_chapter.py --all` passes (citations match reference lists; counts match `PROGRESS.md`).
-- Latest PDF: `build/CADCAM-in-Dentistry-Draft.pdf`, 226 pages, 3.06 MB. In Google Drive (Cadcam folder, ID `1KYAveZ_B75_WVq8y0eUiBkKsMdtvc9Y1`) as `CADCAM-in-Dentistry-vs5-part1.pdf` (pp. 1–113) and `-vs5-part2.pdf` (pp. 114–226). The next upload is **vs6**.
+- Latest PDF: `build/CADCAM-in-Dentistry-Draft.pdf`, 228 pages, 3.07 MB. In Google Drive (Cadcam folder, ID `1KYAveZ_B75_WVq8y0eUiBkKsMdtvc9Y1`) as `CADCAM-in-Dentistry-vs6-part1.pdf` (pp. 1–114) and `-vs6-part2.pdf` (pp. 115–228). The next upload is **vs7**.
+- 2027-01-01: four articles from the author's Google Sheet added to Ch 7, 11 and 19 (see `PROGRESS.md`).
 
 ## Next phase: author review
 The author (Saad) reads and corrects. For each correction: fix it, run `renum.py`, let the hook check pass, and add a one-line rule to "Lessons from the author" in `CLAUDE.md` if it applies book-wide.
@@ -16,7 +17,7 @@ The author (Saad) reads and corrects. For each correction: fix it, run `renum.py
 1. **The 39 [UNVERIFIED] marks:** keep, remove the claim, or confirm from the full text.
 2. **Ch 3, ref 12 subtitle:** PubMed truncates it. The committee name was taken from refs 9 and 14 (same series). Check at proofs.
 3. **Ch 1–5 reviews were less independent:** one agent ran the three checks and the filter itself. Ch 6–20 had three separate checker agents and a separate filter. Offer a stricter rerun if wanted (about 20 agents).
-4. **Renumbered references:** Ch 1, 3, 4, 5, 9, 11, 13, 14 and 20. Old → new maps are in the notes files. Older notes sections still use the old numbers.
+4. **Renumbered references:** Ch 1, 3, 4, 5, 7, 9, 11, 13, 14, 19 and 20. Old → new maps are in the notes files. Older notes sections still use the old numbers.
 5. **Ch 19:** "one of the most widespread" CAD/CAM applications is still uncited (listed as general description in the notes).
 
 ## Recurring work
